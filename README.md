@@ -34,18 +34,17 @@ This tool replaces manual QR-code graphic creation for study participant labels.
 ---
 
 ## Installation & Execution
-
 ### Option A: Run via Python
-```bash
+``bash
 pip install qrcode Pillow
-python gui.py
+python gui.py``
+### Option B: Run via Python
+``bash
+pip install pyinstaller
+pyinstaller --onefile --noconsole --name="Clinical_Label_Maker" gui.py``
 
 ---
 
-###Option B: Build Standalone Executable (.exe)
-Bash
-pip install pyinstaller
-pyinstaller --onefile --noconsole --name="Clinical_Label_Maker" gui.py
 
 ##Disclaimer
 This repository contains a generalized, anonymized portfolio version of an internal workflow automation tool developed during my role as a Student Research Assistant. All institutional identifiers, internal study codes, and sample data have been removed. All Rights Reserved.
