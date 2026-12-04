@@ -4,6 +4,9 @@ An offline, privacy-first Python desktop application (`tkinter`, `Pillow`, `qrco
 
 **Developer:** Donya Zekavat
 
+##Disclaimer
+This repository contains a generalized, anonymized portfolio version of an internal workflow automation tool developed during my role as a Student Research Assistant. All institutional identifiers, internal study codes, and sample data have been removed. All Rights Reserved.
+
 ---
 
 ## Overview & Use Case
@@ -46,5 +49,3 @@ pyinstaller --onefile --noconsole --name="Clinical_Label_Maker" gui.py``
 ---
 
 
-##Disclaimer
-This repository contains a generalized, anonymized portfolio version of an internal workflow automation tool developed during my role as a Student Research Assistant. All institutional identifiers, internal study codes, and sample data have been removed. All Rights Reserved.
